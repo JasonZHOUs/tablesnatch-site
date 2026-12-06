@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableSnatch – Export web tables to CSV, Excel or Google Sheets</title>
+<meta name="description" content="TableSnatch is a free Chrome extension that exports any HTML table on a webpage to CSV or Excel, or copies it to Google Sheets. Runs fully in your browser.">
+<link rel="icon" href="icons/icon32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav wrap">
+  <a class="brand" href="#"><img src="icons/icon48.png" alt="" width="32" height="32">TableSnatch</a>
+  <a class="btn small" href="https://chromewebstore.google.com/detail/tablesnatch/dloiinejmnmaifbdlpdfipapbfbbjpdi">Add to Chrome</a>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <h1>Get any web table into a spreadsheet in two clicks.</h1>
+      <p class="lead">TableSnatch finds the tables on the page you're viewing. Pick one, untick the columns you don't need, then export to CSV or Excel or copy it straight into Google Sheets.</p>
+      <div class="cta">
+        <a class="btn" href="https://chromewebstore.google.com/detail/tablesnatch/dloiinejmnmaifbdlpdfipapbfbbjpdi">Add to Chrome – it's free</a>
+        <a class="link" href="#how">See how it works →</a>
+      </div>
+      <p class="note">No account. No sign-up. Your data never leaves your browser.</p>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="mock-head"><img src="icons/icon32.png" alt="" width="18" height="18">TableSnatch</div>
+      <div class="row on">● Table 1 <span>6 rows × 5 cols</span></div>
+      <div class="row">○ Table 2 <span>11 rows × 4 cols</span></div>
+      <div class="cols"><b>Columns</b><span class="chk">☑ Country</span><span class="chk">☑ Population</span><span class="chk off">☐ Area</span><span class="chk">☑ Growth</span></div>
+      <div class="btns"><i>Export CSV</i><i>Export Excel</i><i>Copy</i></div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap steps">
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Open a page with a table</b>Click the TableSnatch icon. It lists every table on the page with its size.</li>
+      <li><b>Pick the table and columns</b>Untick columns you don't need. Name the file if you like.</li>
+      <li><b>Export or copy</b>Download CSV or .xlsx, or copy and paste into Google Sheets or Excel.</li>
+    </ol>
+  </section>
+
+  <section class="wrap features">
+    <h2>What you get</h2>
+    <div class="grid">
+      <div class="card"><h3>Finds every table</h3><p>Detects the HTML tables on the current page, including ones with merged cells, and shows the row and column count of each.</p></div>
+      <div class="card"><h3>Only the columns you need</h3><p>Leave out ID columns, notes or anything else before you export, so you skip the clean-up step.</p></div>
+      <div class="card"><h3>CSV or real Excel files</h3><p>CSV opens correctly in Excel (UTF-8). The .xlsx export is a native Excel workbook.</p></div>
+      <div class="card"><h3>Copy to Google Sheets</h3><p>One click copies the table. Paste it into Sheets or Excel and the columns line up.</p></div>
+      <div class="card"><h3>Custom file names</h3><p>Name the export before you download it instead of renaming files afterwards.</p></div>
+      <div class="card"><h3>Free</h3><p>No trial, no paywall, no account.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap privacy">
+    <div>
+      <h2>Private by design</h2>
+      <p>TableSnatch runs entirely in your browser. It only reads the page when you click its icon, and it has no servers, no analytics and no tracking. Nothing you export is uploaded anywhere.</p>
+      <p><a href="https://jasonzhous.github.io/tablesnatch-privacy/">Read the privacy policy →</a></p>
+    </div>
+    <ul>
+      <li>Only the <code>activeTab</code> and <code>scripting</code> permissions</li>
+      <li>No network requests</li>
+      <li>No account or sign-in</li>
+      <li>No data collected</li>
+    </ul>
+  </section>
+
+  <section class="wrap limits">
+    <h2>Good to know</h2>
+    <p>TableSnatch works with standard HTML tables on the page you're looking at. It doesn't follow pagination or combine several pages, and it can't read tables drawn with non-table layouts or inside images or PDFs. It's available for Chrome.</p>
+  </section>
+
+  <section id="feedback" class="wrap feedback">
+    <h2>Tell us what to build next</h2>
+    <p>Found a table it can't read? Need multi-page export or something custom? Open an issue. Every report is read.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/JasonZHOUs/tablesnatch-privacy/issues/new">Send feedback</a>
+      <a class="link" href="https://github.com/JasonZHOUs/tablesnatch-privacy/issues">View open issues</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 TableSnatch</span>
+  <a href="https://jasonzhous.github.io/tablesnatch-privacy/">Privacy</a>
+  <a href="https://chromewebstore.google.com/detail/tablesnatch/dloiinejmnmaifbdlpdfipapbfbbjpdi">Chrome Web Store</a>
+</footer>
+</body>
+</html>
